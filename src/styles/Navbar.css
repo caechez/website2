@@ -1,0 +1,73 @@
+.navbar {
+  min-height: 90px;
+  position: sticky;
+  top: 0;
+  mix-blend-mode: difference;
+
+  z-index: 100;
+
+  /* outline: solid;
+  outline-color: white; */
+}
+.navbar .menu-container{
+  position: absolute;
+  right: 26px;
+  top: 90px;
+  min-width: 200px;
+  display: grid;
+
+  /* border: solid;
+  border-color: white; */
+
+  font-size: 24px;
+  font-family: IBM Plex Mono, monospace;
+}
+
+.navbar h2{
+  color: white;
+   font-size: inherit;
+   padding-left: 10px;
+   margin: 0;
+}
+
+.navbar Link {
+  text-decoration: none;
+}
+
+.navbar .border-wrapper{
+  border: solid;
+  border-color: white;
+  border-bottom: none;
+  border-left:none;
+  border-width: 2px;
+
+}
+
+@media only screen and (max-width: 1050px){
+  .navbar{
+    min-height: 90px;
+    position:relative;
+  }
+
+  .navbar .menu-container{
+    display: flex;
+    border:solid 2px white;
+    border-left:none;
+    border-bottom: none;
+    right: 25px;
+    top: 34px;
+  }
+  .navbar .border-wrapper {
+    border:none;
+  }
+  .navbar h2{
+    padding-right: 15px;
+  }
+}
+
+@media only screen and (max-width: 815px){
+  .navbar .menu-container{
+    font-size: 20px;
+    top: 39px;
+  }
+}
